@@ -1,0 +1,9 @@
+notice=document.getElementById("notice");
+notice.addEventListener("mouseover",function(){
+    notice.style.backgroundColor="green";
+    notice.style.color="yellow";
+});
+notice.addEventListener("mouseout",function(){
+    notice.style.backgroundColor="white";
+    notice.style.color="black";
+});
